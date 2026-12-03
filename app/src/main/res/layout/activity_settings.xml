@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:padding="24dp">
+        <com.google.android.material.button.MaterialButton android:id="@+id/back"
+            style="@style/Widget.Material3.Button.TextButton" android:layout_width="wrap_content"
+            android:layout_height="wrap_content" android:text="Назад" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:textColor="?attr/colorOnSurface" android:text="Тема й фон"
+            android:textSize="27sp" android:textStyle="bold" android:paddingBottom="15dp" />
+        <com.google.android.material.materialswitch.MaterialSwitch android:id="@+id/dark_theme"
+            android:layout_width="match_parent" android:layout_height="56dp" android:text="Темна тема" />
+        <com.google.android.material.button.MaterialButton android:id="@+id/pick_photo"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="Вибрати фонове зображення" />
+        <com.google.android.material.button.MaterialButton android:id="@+id/clear_photo"
+            style="@style/Widget.Material3.Button.OutlinedButton" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:text="Скинути фон" />
+        <ImageView android:id="@+id/photo_preview" android:layout_width="match_parent"
+            android:layout_height="180dp" android:layout_marginTop="12dp"
+            android:scaleType="centerCrop" android:contentDescription="Попередній перегляд фону" />
+    </LinearLayout>
+</ScrollView>

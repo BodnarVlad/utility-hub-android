@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:padding="24dp">
+        <com.google.android.material.button.MaterialButton android:id="@+id/back"
+            style="@style/Widget.Material3.Button.TextButton" android:layout_width="wrap_content"
+            android:layout_height="wrap_content" android:text="Назад" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="Shake Reminder" android:textColor="?attr/colorOnSurface"
+            android:textSize="27sp" android:textStyle="bold" android:paddingBottom="12dp" />
+        <com.google.android.material.materialswitch.MaterialSwitch android:id="@+id/listen"
+            android:layout_width="match_parent" android:layout_height="52dp" android:text="Розпізнавати струшування" />
+        <TextView android:id="@+id/duration_label" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:textColor="?attr/colorOnSurfaceVariant"
+            android:paddingTop="10dp" />
+        <com.google.android.material.slider.Slider android:id="@+id/duration"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:valueFrom="10" android:valueTo="60" android:stepSize="5"
+            android:contentDescription="Тривалість у секундах" />
+        <Spinner android:id="@+id/sensitivity" android:layout_width="match_parent"
+            android:layout_height="48dp" android:contentDescription="Чутливість датчика" />
+        <TextView android:id="@+id/state" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:textSize="19sp" android:paddingTop="16dp"
+            android:textColor="?attr/colorOnSurface" android:accessibilityLiveRegion="polite" />
+        <TextView android:id="@+id/time" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:textSize="40sp"
+            android:textColor="?attr/colorOnSurface" />
+        <ProgressBar android:id="@+id/progress" style="?android:attr/progressBarStyleHorizontal"
+            android:layout_width="match_parent" android:layout_height="12dp" android:max="100" />
+        <com.google.android.material.button.MaterialButton android:id="@+id/manual"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="18dp" android:text="Запустити таймер" />
+    </LinearLayout>
+</ScrollView>
